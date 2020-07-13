@@ -57,4 +57,4 @@ The web portal presents procurement information in compliance with legislation r
 
 ***
 
-The system architecture is based on a generic UNCITRAL-aligned eProcurement systems architecture, that can be consulted here: [ARCHITECTURE OF THE OCDS OPEN SOURCE CENTRAL UNIT OF THE ELECTRONIC PUBLIC PROCUREMENT SYSTEM](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/ARCHITECTURE%20OF%20THE%20OCDS%20OPEN%20SOURCE%20CENTRAL%20UNIT%20OF%20THE%20ELECTRONIC%20PUBLIC%20PROCUREMENT%20SYSTEM.pdf)
+The system architecture is based on a generic UNCITRAL-aligned eProcurement systems architecture, that can be consulted here: [ARCHITECTURE OF THE OCDS OPEN SOURCE CENTRAL UNIT OF THE ELECTRONIC PUBLIC PROCUREMENT SYSTEM](https://github.com/MTender-Description/MTender/blob/master/supporting%20documents/ARCHITECTURE%20OF%20THE%20OCDS%20OPEN%20SOURCE%20CENTRAL%20UNIT%20OF%20THE%20ELECTRONIC%20PUBLIC%20PROCUREMENT%20SYSTEM.pdf)
