@@ -6,4 +6,4 @@ Implementing MTender through a gradual process and initially launching some proc
 
 
 
-![Implementation plan](https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/Implementation%20phases.png)
+![Implementation plan](https://github.com/MTender-Description/MTender/blob/master/Pictures%20and%20logos/Implementation%20phases.png)

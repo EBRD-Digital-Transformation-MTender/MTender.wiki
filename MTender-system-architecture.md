@@ -1,7 +1,7 @@
 **MTender** consists of following set of components and environments:
 
 
-[ ![](https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender_High-level_architecture_diagram.jpg) ](https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender_High-level_architecture_diagram.jpg)
+[ ![](https://github.com/MTender-Description/MTender/blob/master/Pictures%20and%20logos/MTender_High-level_architecture_diagram.jpg) ](https://github.com/MTender-Description/MTender/blob/master/Pictures%20and%20logos/MTender_High-level_architecture_diagram.jpg)
 
 
 **NEPPs**

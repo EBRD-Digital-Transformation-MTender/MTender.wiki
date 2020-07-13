@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/Stakeholders_logos.png">
+  <img src="https://github.com/MTender-Description/MTender/blob/master/Pictures%20and%20logos/Stakeholders_logos.png">
 </p>
 
 **MTender** was developed through the collaboration of international partners who share Open Government values and aim to promote a governance model that ensures a transparent and efficient digitalisation of the public procurement function:
