@@ -1,4 +1,4 @@
-##  [**MTender**](https://github.com/MTendereProcurementSystem/MTender/wiki)
+##  [**MTender**](https://github.com/MTender-Description/MTender/wiki)
 
 ### [**Key facts about MTender**](https://github.com/MTender-Description/MTender/wiki/Key-facts-about-MTender) 
 
@@ -7,10 +7,10 @@
 ### [**MTender – next generation multi-platform electronic public procurement**](https://github.com/MTender-Description/MTender/wiki/MTender-%E2%80%93-next-generation-multi-platform-electronic-public-procurement)
 
 ###  **MTender system** 
-* [**Disruptive technologies**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-disruptive-technologies) 
-* [**System features**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-features) 
-* [**Architecture**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-system-architecture) 
-* [**Implementation approach**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-implementation-plan)
+* [**Disruptive technologies**](https://github.com/MTender-Description/MTender/wiki/MTender-disruptive-technologies) 
+* [**System features**](https://github.com/MTender-Description/MTender/wiki/MTender-features) 
+* [**Architecture**](https://github.com/MTender-Description/MTender/wiki/MTender-system-architecture) 
+* [**Implementation approach**](https://github.com/MTender-Description/MTender/wiki/MTender-implementation-plan)
 * [**Technical documentation**](https://mtendereprocurementsystem.github.io/MTender-Documentation/)
 * [**Source code**](https://github.com/MTenderSourceCode)
 * [**Additional documentation**](https://github.com/MTender-Description/MTender/wiki/Additional-documentation)
