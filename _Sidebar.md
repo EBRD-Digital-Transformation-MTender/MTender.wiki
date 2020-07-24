@@ -17,3 +17,4 @@
 
 ### [**Partners and stakeholders**](https://github.com/MTender-Description/MTender/wiki/Partners-and-stakeholders) 
 
+### [**EBRD Digital Transformation GitHub**](https://github.com/EBRDDigitalTransformation/EBRD-Digital-Transformation/wiki) 
