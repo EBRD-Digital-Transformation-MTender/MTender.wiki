@@ -12,7 +12,7 @@
 * [**Architecture**](https://github.com/MTender-Description/MTender/wiki/MTender-system-architecture) 
 * [**Implementation approach**](https://github.com/MTender-Description/MTender/wiki/MTender-implementation-plan)
 * [**Technical documentation**](https://mtendereprocurementsystem.github.io/MTender-Documentation/)
-* [**Source code**](https://github.com/MTenderSourceCode)
+* [**Source code**](https://github.com/EBRD-Digital-Transformation-MTenderCode)
 * [**Additional documentation**](https://github.com/MTender-Description/MTender/wiki/Additional-documentation)
 
 ### [**Partners and stakeholders**](https://github.com/MTender-Description/MTender/wiki/Partners-and-stakeholders) 
