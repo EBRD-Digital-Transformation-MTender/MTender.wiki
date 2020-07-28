@@ -11,7 +11,7 @@
 * [**System features**](https://github.com/MTender-Description/MTender/wiki/MTender-features) 
 * [**Architecture**](https://github.com/MTender-Description/MTender/wiki/MTender-system-architecture) 
 * [**Implementation approach**](https://github.com/MTender-Description/MTender/wiki/MTender-implementation-plan)
-* [**Technical documentation**](https://mtendereprocurementsystem.github.io/MTender-Documentation/)
+* [**Technical documentation**](https://ebrd-digital-transformation-mtender.github.io/Documentation/)
 * [**Source code**](https://github.com/EBRD-Digital-Transformation-MTenderCode)
 * [**Additional documentation**](https://github.com/MTender-Description/MTender/wiki/Additional-documentation)
 
