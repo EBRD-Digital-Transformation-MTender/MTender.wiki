@@ -11,7 +11,7 @@
     * [MConnect API](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/6.1.%20MTender%20-%20MConnect%20integration_API.pdf)
     * [MConnect Information available](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/6.2.%20MConnect%20Integration%20_requested%20vs%20available%20data.docx)
 
-* [Audit report](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/8.%20MTender%20Audit%20Report%20-%20Final.docx)
+* [Audit report](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/8.%20MTender%20Audit%20Report%20-%20Final.pdf)
     * [Audit Terms of Reference](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/8.1.%20EBRD_ToR%20for%20MTender%20Phase%202%20Pilot%20Implementation%20Auditor.docx)
 
 * [Multi-criteria eAuction documentation](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/7.%20Report%20of%20completion%20of%20Multi-Criteria%20eAuction.docx)
