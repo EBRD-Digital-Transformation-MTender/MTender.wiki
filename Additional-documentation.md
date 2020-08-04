@@ -20,4 +20,4 @@
 
 * [MTender Handover presentation](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/10.%20MTender%20Handover%20presentation.pptx)
 
-* [MTender_Article 48_SBD_Goods_Restricted Tender_May_2020](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article 48_SBD_Goods_Restricted Tender_May_2020.docx)
+* [MTender_Article 48_SBD_Goods_Restricted Tender_May_2020](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article%2048_SBD_Goods_Open%20Tender_June_2020.docx)
