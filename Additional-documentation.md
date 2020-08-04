@@ -20,10 +20,10 @@
 
 * [MTender Handover presentation](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/10.%20MTender%20Handover%20presentation.pptx)
 
-* [MTender_Article 48_SBD_Goods_Open Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article%2048_SBD_Goods_Open%20Tender_June_2020.docx)
+* [Draft MTender Article 48 SBD Goods Open Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article%2048_SBD_Goods_Open%20Tender_June_2020.docx)
 
-* [MTender_Article 48_SBD_Goods_Restricted Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article%2048_SBD_Goods_Restricted%20Tender_May_2020.docx)
+* [Draft MTender Article 48 SBD Goods Restricted Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article%2048_SBD_Goods_Restricted%20Tender_May_2020.docx)
 
-* [Regulation on procurement conducted via Open Tender_Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Open%20Tender_Government_v_June_2020.docx)
+* [Draft Regulation on procurement conducted via Open Tender Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Open%20Tender_Government_v_June_2020.docx)
 
-* [Regulation on procurement conducted via Restricted Tender_Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Restricted%20Tender_Government_v_July_2020.docx)
+* [Draft Regulation on procurement conducted via Restricted Tender Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Restricted%20Tender_Government_v_July_2020.docx)
