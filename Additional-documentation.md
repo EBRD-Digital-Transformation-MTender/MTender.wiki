@@ -28,4 +28,4 @@
 
 * [Draft Regulation on procurement conducted via Restricted Tender Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Restricted%20Tender_Government_v_July_2020.docx)
 
-* [EU Delegation Annex II ToR_TA e-procurement](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/13.%20EU%20Delegation%20Annex%20II%20ToR_TA%20e-procurement.pdf)
+* [EU Delegation - Terms of Reference of eProcurement system](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/13.%20EU%20Delegation%20Annex%20II%20ToR_TA%20e-procurement.pdf)
