@@ -31,3 +31,9 @@
 * [EU Delegation - Terms of Reference of eProcurement system](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/13.%20EU%20Delegation%20Annex%20II%20ToR_TA%20e-procurement.pdf)
 
 * [API Establishment of a Framework Agreement](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/API_%20Establishment%20of%20a%20Framework%20Agreement.docx)
+
+* [Blueprint for Restricted procedure](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Blueprint%20for%20Restricted%20procedure.docx)
+
+* [Blueprint for execution of FA](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Blueprint%20for%20execution%20of%20FA.docx)
+
+* [Test Protocol - Initiation and awarding of procurement procedures](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Test%20Protocol%20-%20Initiation%20and%20awarding%20of%20procurement%20procedures.docx)
