@@ -6,6 +6,8 @@
 
 * [Rollout adminstrator guide](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/5.%20MTender_CDU_Administrator%20Rollout%20Guide_v1.0.docx)
 
+* [Multi-criteria Online Real Time Automated evaluation](https://github.com/EBRD-Digital-Transformation-MTender/MTender/upload/master/supporting%20documents)
+
 * [MConnect integration](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/6.%20Report%20on%20completion%20of%20MConnect%20integration.docx)
 
     * [MConnect API](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/6.1.%20MTender%20-%20MConnect%20integration_API.pdf)
