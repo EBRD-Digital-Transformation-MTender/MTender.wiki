@@ -49,3 +49,5 @@
 * [Test Protocol - Initiation and awarding of procurement procedures](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Test%20Protocol%20-%20Initiation%20and%20awarding%20of%20procurement%20procedures.docx)
 
 *[Framework Agreement Processes, Technical Design and Data Model](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/FRAMEWORK%20AGREEMENT%20PROCESSES%20AND%20DATA%20MODEL.docx)
+
+*[Framework Agreements functionality - Functional Design](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_FAs_Functional%20design.docx)
