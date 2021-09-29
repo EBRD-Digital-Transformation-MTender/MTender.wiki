@@ -34,6 +34,8 @@
 
 * [API Establishment of a Framework Agreement](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/API_%20Establishment%20of%20a%20Framework%20Agreement.docx)
 
+* [API for Competitive Procedures](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_API%20for%20Competitive%20Procedures.docx)
+
 * [Framework Agreement Test Cases](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/FA%20test%20cases.docx)
 
 * [MTender Framework Agreement Test Report](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender%20Framework%20Agreement_test_report.docx)
