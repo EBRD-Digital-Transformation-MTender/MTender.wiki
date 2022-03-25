@@ -2,7 +2,8 @@
 * [Business requirements and use cases](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/1.%20MTender_Technical%20Specification_v17.0.docx)
 
 * [Deployment manual](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.%20MTender%20Deployment%20documentation_v1.0.docx)
-    * [Deployment manual - annexes](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.1.%20MTender%20Deployment%20documentation_attachments.zip)
+
+* [Deployment manual - annexes](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.1.%20MTender%20Deployment%20documentation_attachments.zip)
 
 * [Rollout adminstrator guide](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/5.%20MTender_CDU_Administrator%20Rollout%20Guide_v1.0.docx)
 
@@ -49,6 +50,8 @@
 * [Test Protocol - Initiation and awarding of procurement procedures](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Test%20Protocol%20-%20Initiation%20and%20awarding%20of%20procurement%20procedures.docx)
 
 *[Framework Agreement Processes, Technical Design and Data Model](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/FRAMEWORK%20AGREEMENT%20PROCESSES%20AND%20DATA%20MODEL.docx)
+
+*[MTender Framework Agreement - Data Model](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender%20Framework%20Agreement%20-%20Data%20Model.docx)
 
 *[Framework Agreements functionality - Functional Design](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_FAs_Functional%20design.docx)
 
