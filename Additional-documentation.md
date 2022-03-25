@@ -53,3 +53,5 @@
 *[Framework Agreements functionality - Functional Design](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_FAs_Functional%20design.docx)
 
 *[Framework Agreements - Establishment BPMN](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Framework%20Agreement%20-%20establishment%20(BPMN).png)
+
+*[Framework Agreement - Execution Techniques BPMN](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/frameworkAgreement-execution_techniques.png)
