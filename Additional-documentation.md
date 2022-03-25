@@ -51,3 +51,5 @@
 *[Framework Agreement Processes, Technical Design and Data Model](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/FRAMEWORK%20AGREEMENT%20PROCESSES%20AND%20DATA%20MODEL.docx)
 
 *[Framework Agreements functionality - Functional Design](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_FAs_Functional%20design.docx)
+
+*[Framework Agreements - Establishment BPMN](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Framework%20Agreement%20-%20establishment%20(BPMN).png)
