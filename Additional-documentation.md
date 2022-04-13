@@ -5,6 +5,8 @@
 
 * [Deployment manual - annexes](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.1.%20MTender%20Deployment%20documentation_attachments.zip)
 
+* [Deployment manual - video-guide](https://everisgroup-my.sharepoint.com/:f:/g/personal/darosaot_emeal_nttdata_com/EhZ8YkIaS35HkM0U_YedsY8BoAQt2BgErESb9YYMVhWBdA?e=avfFNf)
+
 * [Rollout adminstrator guide](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/5.%20MTender_CDU_Administrator%20Rollout%20Guide_v1.0.docx)
 
 * [Multi-criteria Online Real Time Automated evaluation](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_%20Multi-criteria%20Online%20Real%20Time%20Automated%20evaluation.docx)
