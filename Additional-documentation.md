@@ -1,5 +1,5 @@
 
-* [Business requirements and use cases](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/1.%20MTender_Technical%20Specification_v17.0.docx)
+* [Business requirements and use cases](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/7eaaf7037ebc303a069585d8cf55bddc6f3596f2/supporting%20documents/5_2_EBRD_MTender_Technical%20Specifications_v17.0.docx)
 
 * [Deployment manual](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.%20MTender%20Deployment%20documentation_v1.0.docx)
 
