@@ -27,7 +27,7 @@
 
 * [Draft MTender Article 48 SBD Goods Open Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/e4e4cda11cc2f8a85c4ef11d9bd76288093a26c0/supporting%20documents/MTender_Article%2048_SBD_Goods_Open%20Tender_December_2020.docx)
 
-* [Draft MTender Article 48 SBD Goods Restricted Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article%2048_SBD_Goods_Restricted%20Tender_May_2020.docx)
+* [Draft MTender Article 48 SBD Goods Restricted Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/d15d62c4a6cd6183a35d0336588c9bfdf9555b7c/supporting%20documents/MTender_Article%2048_SBD_Services_Open%20Tender_Restricted%20Tender_April_2020.docx)
 
 * [Draft Regulation on procurement conducted via Open Tender Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Open%20Tender_Government_v_June_2020.docx)
 
