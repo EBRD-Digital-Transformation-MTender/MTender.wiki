@@ -43,7 +43,7 @@
 
 * [MTender Framework Agreement Test Report](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender%20Framework%20Agreement_test_report.docx)
 
-* [Blueprint for Restricted procedure](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Blueprint%20for%20Restricted%20procedure.docx)
+* [Blueprint for Restricted procedure](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/2563caf8948c2f90aaa85b04e5c9a7dd008be13e/supporting%20documents/P2-T1-A5-S3%20Blueprint%20for%20Restricted%20procedure.docx)
 
 * [Blueprint for execution of FA](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Blueprint%20for%20execution%20of%20FA.docx)
 
