@@ -11,7 +11,7 @@
 
 * [Multi-criteria Online Real Time Automated evaluation](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_%20Multi-criteria%20Online%20Real%20Time%20Automated%20evaluation.docx)
 
-* [MConnect integration](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/6.%20Report%20on%20completion%20of%20MConnect%20integration.docx)
+* [MConnect integration](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/e1074f26138cae49bcc3895dec17e33ebc911ee2/supporting%20documents/Moldova%20Piloting%20MTender%20-%20Deliverable%20MConnect%20integration_completion%20report.docx)
 
     * [MConnect API](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/6.1.%20MTender%20-%20MConnect%20integration_API.pdf)
     * [MConnect Information available](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/6.2.%20MConnect%20Integration%20_requested%20vs%20available%20data.docx)
