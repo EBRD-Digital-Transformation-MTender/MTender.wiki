@@ -31,7 +31,7 @@
 
 * [Draft Regulation on procurement conducted via Open Tender Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/5b548559ce9a878cd5a877ae340d4c9ce64e67ac/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Open%20Tender_Government_v_June_2020%20(2).docx)
 
-* [Draft Regulation on procurement conducted via Restricted Tender Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Restricted%20Tender_Government_v_July_2020.docx)
+* [Draft Regulation on procurement conducted via Restricted Tender Government](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/d9c74f1b408d99de0a161be7bcd7d73845861d4c/supporting%20documents/Regulation%20on%20procurement%20conducted%20via%20Restricted%20Tender_Government_v_July_2020.docx)
 
 * [EU Delegation - Terms of Reference of eProcurement system](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/13.%20EU%20Delegation%20Annex%20II%20ToR_TA%20e-procurement.pdf)
 
