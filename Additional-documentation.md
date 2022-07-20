@@ -5,7 +5,7 @@
 
 * [Deployment manual - annexes](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.1.%20MTender%20Deployment%20documentation_attachments.zip)
 
-* [Deployment manual - video-guide](https://everisgroup-my.sharepoint.com/:f:/g/personal/darosaot_emeal_nttdata_com/EhZ8YkIaS35HkM0U_YedsY8BoAQt2BgErESb9YYMVhWBdA?e=avfFNf)
+* [Deployment manual - video-guide](https://ebrd.huddle.net/workspace/36712039/files/#/folder/53630368/list)
 
 * [Rollout adminstrator guide](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/5.%20MTender_CDU_Administrator%20Rollout%20Guide_v1.0.docx)
 
@@ -25,7 +25,7 @@
 
 * [MTender Handover presentation](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/10.%20MTender%20Handover%20presentation.pptx)
 
-* [Draft MTender Article 48 SBD Goods Open Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article%2048_SBD_Goods_Open%20Tender_June_2020.docx)
+* [Draft MTender Article 48 SBD Goods Open Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/e4e4cda11cc2f8a85c4ef11d9bd76288093a26c0/supporting%20documents/MTender_Article%2048_SBD_Goods_Open%20Tender_December_2020.docx)
 
 * [Draft MTender Article 48 SBD Goods Restricted Tender](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/MTender_Article%2048_SBD_Goods_Restricted%20Tender_May_2020.docx)
 
