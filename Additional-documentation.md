@@ -49,7 +49,7 @@
 
 * [Blueprint for conclusion of FA](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Blueprint%20for%20conclusion%20of%20FA.docx)
 
-* [Test Protocol - Initiation and awarding of procurement procedures](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Test%20Protocol%20-%20Initiation%20and%20awarding%20of%20procurement%20procedures.docx)
+* [Test Protocol - Initiation and awarding of procurement procedures](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/P2-T1-A1-S2%20Test%20Protocol%20-%20Initiation%20and%20awarding%20of%20procurement%20procedures%20-%20YPTender.docx)
 
 * [Framework Agreement Processes, Technical Design and Data Model](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/FRAMEWORK%20AGREEMENT%20PROCESSES%20AND%20DATA%20MODEL.docx)
 
