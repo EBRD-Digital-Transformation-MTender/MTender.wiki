@@ -35,7 +35,7 @@
 
 * [EU Delegation - Terms of Reference of eProcurement system](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/13.%20EU%20Delegation%20Annex%20II%20ToR_TA%20e-procurement.pdf)
 
-* [API Establishment of a Framework Agreement](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/API_%20Establishment%20of%20a%20Framework%20Agreement.docx)
+* [API Establishment of a Framework Agreement](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/6dff68b78f3543b1474d2168f3c0a8e0cc9576ea/supporting%20documents/API_%20Establishment%20of%20a%20Framework%20Agreement.docx)
 
 * [API for Competitive Procedures](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/82241a167c1a388ba7594cb02a7f064d3e8640a2/supporting%20documents/P2-T1-A4%20MTender_API%20for%20Competitive%20Procedures.docx)
 
