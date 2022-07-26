@@ -45,9 +45,9 @@
 
 * [Blueprint for Restricted procedure](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/2563caf8948c2f90aaa85b04e5c9a7dd008be13e/supporting%20documents/P2-T1-A5-S3%20Blueprint%20for%20Restricted%20procedure.docx)
 
-* [Blueprint for execution of FA](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Blueprint%20for%20execution%20of%20FA.docx)
+* [Blueprint for execution of FA](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/d98959f7e5166c9e9561e437323720c6b2e3e51d/supporting%20documents/P4-T2-A1-M2%20Blueprint%20for%20execution%20of%20FA.docx)
 
-* [Blueprint for conclusion of FA](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/Blueprint%20for%20conclusion%20of%20FA.docx)
+* [Blueprint for conclusion of FA](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/d98959f7e5166c9e9561e437323720c6b2e3e51d/supporting%20documents/P4-T2-A1-M2%20Blueprint%20for%20conclusion%20of%20FA.docx)
 
 * [Test Protocol - Initiation and awarding of procurement procedures](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/P2-T1-A1-S2%20Test%20Protocol%20-%20Initiation%20and%20awarding%20of%20procurement%20procedures%20-%20YPTender.docx)
 
