@@ -3,9 +3,9 @@
 
 * [Deployment manual](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.%20MTender%20Deployment%20documentation_v1.0.docx)
 
-* [Deployment manual - annexes](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.1.%20MTender%20Deployment%20documentation_attachments.zip)
+    * [Deployment manual - annexes](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/4.1.%20MTender%20Deployment%20documentation_attachments.zip)
 
-* [Deployment manual - video-guide](https://ebrd.huddle.net/workspace/36712039/files/#/folder/53630368/list)
+    * [Deployment manual - video-guide](https://ebrd.huddle.net/workspace/36712039/files/#/folder/53630368/list)
 
 * [Rollout adminstrator guide](https://github.com/EBRD-Digital-Transformation-MTender/MTender/blob/master/supporting%20documents/5.%20MTender_CDU_Administrator%20Rollout%20Guide_v1.0.docx)
 
